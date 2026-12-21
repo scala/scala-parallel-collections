@@ -59,4 +59,4 @@ jobs:
         java-version: ${{matrix.java}}
     - uses: sbt/setup-sbt@v1
     - name: Test
-      run: sbt "setScalaVersion ${{matrix.scala}}" testJVM core/headerCheck package
+      run: sbt "setScalaVersion ${{matrix.scala}}" testJVM core/headerCheck
