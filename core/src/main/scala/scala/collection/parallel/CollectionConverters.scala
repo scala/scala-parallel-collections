@@ -18,7 +18,7 @@ import scala.{collection => sc}
 import scala.collection.{immutable => sci, mutable => scm, concurrent => scc}
 
 /** Extension methods for `.par` on sequential collections. */
-object CollectionConverters {
+object CollectionConverters extends CollectionConvertersVersionSpecific {
 
   // TODO Use IsSeqLike, IsIterableLike, etc.
   // Iterable
